@@ -1,1 +1,1 @@
-{"channel": "C0C6GSL6H7Z", "event": "weekly-digest", "key": "e64318cba49b999e479306af824721b24721f9a73a264fdf6f3b986920bf2c79", "mode": "slack", "parts": [], "repo": "kaionn/signal-lab", "run_attempt": "1", "run_id": "50646630034", "schema": 1, "stage": "reserved", "status": "sending"}
+{"channel": "C0C6GSL6H7Z", "event": "weekly-digest", "key": "e64318cba49b999e479306af824721b24721f9a73a264fdf6f3b986920bf2c79", "mode": "slack", "parts": [], "repo": "kaionn/signal-lab", "run_attempt": "1", "run_id": "50646630034", "schema": 1, "stage": "text:0", "status": "sending"}
